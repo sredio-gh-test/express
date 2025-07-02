@@ -1,5 +1,5 @@
 # Use the official Ruby image as the base
-FROM ruby:3.3.3@sha256:3acb1a3f2351748d7ffd4408b179adb96682a93a4a76f30abcb9eb001d95443f
+FROM ruby:3.4.4@sha256:73b4786ffbe07d72ef7a39f169e793d99a11fe132667f259e727e6c440817d39
 
 # Install Jekyll and Bundler
 RUN gem install jekyll bundler
