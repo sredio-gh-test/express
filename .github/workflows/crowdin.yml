@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
 
       - name: crowdin action
-        uses: crowdin/github-action@b8012bd5491b8aa8578b73ab5b5f5e7c94aaa6e2 # https://github.com/crowdin/github-action/releases/tag/v2.7.0
+        uses: crowdin/github-action@0749939f635900a2521aa6aac7a3766642b2dc71 # https://github.com/crowdin/github-action/releases/tag/v2.11.0
         with:
           upload_sources: true
           upload_translations: false
